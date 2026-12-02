@@ -4,7 +4,7 @@
 // selalu menghasilkan frame yang sama, jadi cover bisa diuji thumbnail.
 
 import { MUSHROOMS } from './config.js';
-import { endDay, harvest, newGame, plant, water } from './state.js';
+import { endDay, harvest, newGame, plant, stageFor, water } from './state.js';
 import { plotRect } from './render.js';
 
 function setPlot(state, index, kind, age, waterLevel) {
@@ -14,18 +14,7 @@ function setPlot(state, index, kind, age, waterLevel) {
   plot.water = waterLevel;
   plot.growth = Math.min(1.25, age / MUSHROOMS[kind].peakDays);
   plot.plantedDay = 1;
-  plot.stage = stageForKind(kind, age);
-}
-
-function stageForKind(kind, age) {
-  const def = MUSHROOMS[kind];
-  if (age > def.peakDays + 1) return 5;
-  const ratio = age / def.peakDays;
-  if (ratio >= 0.97) return 4;
-  if (ratio >= 0.68) return 3;
-  if (ratio >= 0.42) return 2;
-  if (ratio >= 0.18) return 1;
-  return 0;
+  plot.stage = stageFor(kind, age);
 }
 
 /** Mengisi petak dengan komposisi campuran tahap tumbuh untuk cover. */

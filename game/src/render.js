@@ -194,11 +194,11 @@ function drawPlot(ctx, state, index, time) {
   const baseY = r.y + r.h - 26;
   if (plot.kind) {
     drawMushroom(ctx, plot, cx, baseY, time);
-    // Nama tahap + nilai panen.
+    // Nama tahap + nilai panen (label puncak dipendekkan supaya tak menabrak cincin).
     ctx.textAlign = 'left';
     ctx.font = `600 11px ${FONT}`;
     ctx.fillStyle = '#9aa3c7';
-    ctx.fillText(STAGES[plot.stage].name, r.x + 10, r.y + 16);
+    ctx.fillText(plot.stage === 4 ? 'PUNCAK' : STAGES[plot.stage].name, r.x + 10, r.y + 16);
     if (plot.stage >= 2) {
       const value = plotValue(state, plot);
       ctx.textAlign = 'right';
