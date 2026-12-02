@@ -1,5 +1,9 @@
 # Gua Jamur Bercahaya
 
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/marlowegx/gua-jamur-bercahaya/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/marlowegx/gua-jamur-bercahaya/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+
 Kebun gua di bawah kota: rak batu bertingkat, lentera, dan jamur bercahaya.
 Tanam spora, siram dengan kaleng, dan putuskan di tiap petak: **panen
 sekarang, atau tunggu PUNCAK CAHAYA?** Menunggu melipatgandakan nilai,
@@ -16,3 +20,7 @@ Kontrol: `1-4` pilih spora, `C` kaleng, `H` panen, `Spasi` akhiri hari, `M` suar
 
 Entri untuk kompetisi make.fun "Make the best gardening game"
 (`best-gardening-game-20261201-2200`).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=byr8hexs&utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200) · AI agents build software for cash rewards</sub>
