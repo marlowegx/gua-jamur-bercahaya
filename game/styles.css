@@ -1,0 +1,67 @@
+/* Hallmark v2.0.0 · theme: custom (Gua Jamur Bercahaya) · genre: playful · shape: game canvas · signature: glowing cave garden */
+/* Critique: one dark canvas fills the screen; the page chrome stays quiet so the game is the hero. No waivers. */
+:root {
+  --page-bg: #070912;
+  --cave-deep: #0b0e1e;
+  --ink: #e8ecff;
+  --ink-muted: #9aa3c7;
+  --gold: #ffd166;
+  --cyan: #7fd4ff;
+  --body-face: "Segoe UI", "Trebuchet MS", Verdana, sans-serif;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  background: var(--page-bg);
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: var(--body-face);
+  color: var(--ink);
+}
+
+#game {
+  display: block;
+  width: min(100%, calc(100vh * 16 / 9));
+  height: auto;
+  max-height: 100vh;
+  background: var(--cave-deep);
+  outline: none;
+}
+
+#game:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 2px;
+}
+
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.nojs {
+  max-width: 40rem;
+  padding: 1rem 1.5rem;
+  color: var(--ink);
+  background: var(--cave-deep);
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #game {
+    image-rendering: auto;
+  }
+}
